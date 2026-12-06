@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+expenses.json
+expenses_backup.json
+expense_report.xlsx
+.venv/
+venv/
